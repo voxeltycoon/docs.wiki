@@ -1,0 +1,19 @@
+**Asset URI** is a unique identifier of the asset. It, in particular, used to reference one asset from another.
+
+URIs are automatically inferred from mod pack directory and asset file names.
+
+### Structure
+
+It always has the next structure: `<modpack>/<asset_name>.<asset_extension>`.
+
+For example, `base/tree.plant`, `your_first_mod/house_2.obj`, or `base/desert.biome`.
+
+### File hierarchy
+
+The actual file hierarchy in mod pack has no effect on the produced URI. Eg. it doesn't matter if target asset is located at *Content/base/biomes/desert.biome* or *Content/base/desert.biome*, the result URI will be the same: `base/desert.biome`.
+
+This effectively means that you can't have two assets with the same file names in one mod pack.
+
+### URIs are always lowercased
+
+Even if the target asset has a non-lowercased name (eg. *TeslaModelS3.spaceship* in mod pack *ElonMask*) its URI still will be `elonmask/taslamodels3.spaceship`. `ElonMask/TeslaModelS3.spaceship` URI will not work.
