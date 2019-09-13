@@ -16,4 +16,4 @@ This effectively means that you can't have two assets with the same file names i
 
 ### URIs are always lowercased
 
-Even if the target asset has a non-lowercased name (eg. *TeslaModelS3.spaceship* in mod pack *ElonMask*) its URI still will be `elonmask/teslamodels3.spaceship`. `ElonMask/TeslaModelS3.spaceship` URI will not work.
+Even if the target asset has a non-lowercased name (eg. *TeslaModelS3.spaceship* in mod pack *ElonMusk*) its URI still will be `elonmusk/teslamodels3.spaceship`. `ElonMusk/TeslaModelS3.spaceship` URI will not work.
