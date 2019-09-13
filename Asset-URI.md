@@ -10,7 +10,7 @@ For example, `base/tree.plant`, `your_first_mod/house_2.obj`, or `base/desert.bi
 
 ### File hierarchy
 
-The actual file hierarchy in mod pack has no effect on the produced URI. Eg. it doesn't matter if target asset is located at *Content/base/biomes/desert.biome* or *Content/base/desert.biome*, the result URI will be the same: `base/desert.biome`.
+The actual file hierarchy in a mod pack has no effect on the produced URI. Eg. it doesn't matter if target asset is located at *Content/base/biomes/desert.biome* or *Content/base/desert.biome*, the result URI will be the same: `base/desert.biome`.
 
 This effectively means that you can't have two assets with the same file names in one mod pack.
 
