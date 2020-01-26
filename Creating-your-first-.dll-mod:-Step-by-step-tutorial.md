@@ -1,0 +1,139 @@
+This tutorial will guide you through the process of creating your first `.dll` mod for Voxel Tycoon.
+
+To get a common understanding of how `.dll` mods work and what is possible to be done with then, please refer [.dll asset documentation page](.dll-asset).
+
+We assume that you have at least basic knowledge of development in C# and Unity.
+
+After finishing this tutorial, you will know how to:
+
+* Setup development environment
+* Build super simple but working `.dll` mod that
+ shows custom in-game notifications
+
+# Set up the environment
+
+`.dll` mods can be built with any tools that could compile your source code into the .NET DLL. This ranges from full-featured IDEs like Visual Studio, to manually calling the compiler on source files.
+
+In this tutorial, we will use **Visual Studio (Community 2019)** for this purpose, as the most straightforward way to build a .NET DLL on Windows. It can be obtained for free from the [official site](https://visualstudio.microsoft.com/vs/).
+
+Besides Visual Studio, you'll need - obviously - a licensed copy of [Voxel Tycoon](//voxeltycoon.xyz/buy) to test and [publish your mods](https://voxeltycoon.xyz/publish_your_mod).
+
+Actually, this concludes all the preparations you need to start developing your first `.dll` mod. As you may notice, even Unity installation is not required.
+
+# Create a new project
+
+WIP
+
+# Write some code
+
+As a simple but working example let's make our mod to show a custom in-game notification when the game is loaded.
+
+## Implement the `IMod` interface
+
+To let the game know what code it should run from  our `.dll` mod, we need to implement the `IMod` interface, situated at the `VoxelTycoon.Modding` namespace.
+
+While `IMod` interface exposes several callbacks, for our mod we need to write custom logic only in `OnGameLoaded` one, and left other methods blank:
+
+```csharp
+    public class Class1 : IMod
+    {
+        public void OnBeforeGameLoad()
+        {
+        }
+
+        public void OnGameLoaded()
+        {
+            // That's where our mod logic goes.
+        }
+
+        public void Read(StateBinaryReader reader)
+        {
+        }
+
+        public void Write(StateBinaryWriter writer)
+        {
+        }
+    }
+```
+
+## Access Notification Manager API
+
+To show our notification in-game, we need to access **Notification Manager**. Besides other methods it exposes, the most we interested in currently is this one:
+
+```csharp
+public Notification Push(NotificationPriority priority,
+    Color color,
+    string title,
+    string message,
+    INotificationAction action,
+    FontIcon icon)
+```
+
+Let's call it from our mod's code:
+
+```csharp
+public void OnGameLoaded()
+{
+    // Maximum priority so we never miss it.
+    var priority = NotificationPriority.Critical;
+
+    // Make the notification look fancy by setting the color
+    // to the current company color.
+    var color = Company.Current.Color;
+
+    var title = "Hello World!";
+    var message = "Oh gosh, this is my first ever C# mod " +
+    "for VT, and it's actually working for some reason!";
+
+    // Action is executed when player clicks on notification.
+    // For the sake of simplicity, we will not cover notification
+    // actions in this tutorial, so we just pass default value (null),
+    // which effectively means no action will be executed on click.
+    var action = default(INotificationAction);
+
+    // Use custom FontAwesome (https://fontawesome.com/icons) icon
+    var icon = FontIcon.FaSolid("\uf7e4");
+
+    // And finally, call the API
+    NotificationManager.Current.Push(priority,
+        color,
+        title,
+        message,
+        action,
+        icon);
+}
+```
+
+> There's a lot of managers present around the code of Voxel Tycoon. Most of the game API is accessable through them.
+
+> By the way, you can create your own managers by inheriting from `Manager<T>` or `LazyManager<T>` classes.
+
+# Run the mod
+
+That's it! Our brilliant mod is almost ready to be put in the game.
+
+## Compile the mod into a DLL
+
+Now we need to compile our source code to a DLL file that can be put into the game. To do this, just hit <kbd>F6</kbd>. Yeah, that easy!
+
+After the build process successfully finishes, you will find the result DLL at the `<project location>/bin/Debug/<project name>.dll` directory.
+
+> Depending on chosen [build configuration](https://docs.microsoft.com/en-us/visualstudio/debugger/how-to-set-debug-and-release-configurations?view=vs-2019), the DLL may be built to `Release` directory instead of `Debug`. 
+
+## Run the game
+
+As we now have a DLL, we can put it into the game. Just copy the DLL to your mod directory inside the `Content` folder, just as you do with any other mod asset. Now you can run VT, and start the new game with your mod enabled.
+
+> To avoid manual copying the DLL file after every change, you can setup [post-build event](https://docs.microsoft.com/en-us/visualstudio/ide/how-to-specify-build-events-csharp?view=vs-2019) in the project settings.
+
+# Enjoy yourself
+
+Congratulations! You've just created such an amazing mod, just as you are! ✨
+
+As a conclusion, take a look at some points that were left outside of the scope of this tutorial:
+
+* One DLL can contain not just one code file, but any amount you need
+* Also, there may be more than one implementation of `IMod` interface
+* As [stated there](https://github.com/voxeltycoon/docs/wiki/.dll-asset#wheres-api-documentation), feel free to explore the game code base for existent and possible APIs, and let us know what you think!
+
+Happy coding! 💜
