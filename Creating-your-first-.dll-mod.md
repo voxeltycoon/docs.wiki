@@ -30,6 +30,10 @@ Then choose *Class Library (.NET Standard)* (make sure you choose C# one, not Vi
 
 [[assets/dll-mod-tutorial-2.png]]
 
+If you can't find this template, you'll need to add *.NET Desktop development* workload to your installation of Visual Studio:
+
+[[assets/dll-mod-tutorial-2-1.png]]
+
 Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
 
 [[assets/dll-mod-tutorial-3.png]]
