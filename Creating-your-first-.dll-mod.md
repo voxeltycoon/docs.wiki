@@ -22,7 +22,19 @@ Actually, this concludes all the preparations you need to start developing your 
 
 # Create a new project
 
-WIP
+After you launch Visual Studio, you'll see welcome window. Hit *Create new project* there:
+![](assets/dll-mod-tutorial-1.png)
+Then choose *Class Library (.NET Standard)*:
+![](assets/dll-mod-tutorial-2.png)
+Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
+![](assets/dll-mod-tutorial-3.png)
+Now, we need to add references to libraries that contain APIs we want to access. To do this, right click on the project dependecies item in the *Solution Exolorer* (1), then click on *Add Reference...* (2): 
+![](assets/dll-mod-tutorial-4.png)
+*Reference Manager* window will appear. Hit *Browse* on the left (1) then *Browse* at the bottom (2) and select 
+`Assembly-CSharp.dll` and `UnityEngine.CoreModule.dll` libraries that can be found in `VoxelTycoon_Data/Managed` directory inside the game folder (3): 
+![](assets/dll-mod-tutorial-5.png)
+
+Project for our mod is ready! Now it's time to make it do something.
 
 # Write some code
 
@@ -122,7 +134,7 @@ After the build process successfully finishes, you will find the result DLL at t
 
 ## Run the game
 
-As we now have a DLL, we can put it into the game. Just copy the DLL to your mod directory inside the `Content` folder, just as you do with any other mod asset. Now you can run VT, and start the new game with your mod enabled.
+As we now have a DLL, we can put it into the game. Just copy the DLL to your mod directory inside the game's *Content* folder, just as you do with any other mod asset. Now you can run VT, and start the new game with your mod enabled.
 
 > To avoid manual copying the DLL file after every change, you can setup [post-build event](https://docs.microsoft.com/en-us/visualstudio/ide/how-to-specify-build-events-csharp?view=vs-2019) in the project settings.
 
