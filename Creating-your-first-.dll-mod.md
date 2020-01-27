@@ -16,6 +16,10 @@ After finishing this tutorial, you will know how to:
 
 In this tutorial, we will use **Visual Studio (Community 2019)** for this purpose, as the most straightforward way to build a .NET DLL on Windows. It can be obtained for free from the [official site](https://visualstudio.microsoft.com/vs/).
 
+Ensure that you have *.NET Desktop development* workload installed:
+
+[[assets/dll-mod-tutorial-2-1.png]]
+
 Besides Visual Studio, you'll need - obviously - a licensed copy of [Voxel Tycoon](//voxeltycoon.xyz/buy) to test and [publish your mods](https://voxeltycoon.xyz/publish_your_mod).
 
 Actually, this concludes all the preparations you need to start developing your first `.dll` mod. As you may notice, even Unity installation is not required.
@@ -29,10 +33,6 @@ After you launch Visual Studio, you'll see the welcome window. Hit *Create new p
 Then choose *Class Library (.NET Standard)* (make sure you choose C# one, not Visual Basic):
 
 [[assets/dll-mod-tutorial-2.png]]
-
-If you can't find this template, you'll need to add *.NET Desktop development* workload to your installation of Visual Studio:
-
-[[assets/dll-mod-tutorial-2-1.png]]
 
 Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
 
