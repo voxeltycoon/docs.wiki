@@ -26,7 +26,7 @@ After you launch Visual Studio, you'll see the welcome window. Hit *Create new p
 
 [[assets/dll-mod-tutorial-1.png]]
 
-Then choose *Class Library (.NET Standard)*:
+Then choose *Class Library (.NET Standard)* (make sure you choose C# one, not Visual Basic):
 
 [[assets/dll-mod-tutorial-2.png]]
 
