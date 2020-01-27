@@ -22,19 +22,27 @@ Actually, this concludes all the preparations you need to start developing your 
 
 # Create a new project
 
-After you launch Visual Studio, you'll see welcome window. Hit *Create new project* there:
-![](assets/dll-mod-tutorial-1.png)
-Then choose *Class Library (.NET Standard)*:
-![](assets/dll-mod-tutorial-2.png)
-Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
-![](assets/dll-mod-tutorial-3.png)
-Now, we need to add references to libraries that contain APIs we want to access. To do this, right click on the project dependecies item in the *Solution Exolorer* (1), then click on *Add Reference...* (2): 
-![](assets/dll-mod-tutorial-4.png)
-*Reference Manager* window will appear. Hit *Browse* on the left (1) then *Browse* at the bottom (2) and select 
-`Assembly-CSharp.dll` and `UnityEngine.CoreModule.dll` libraries that can be found in `VoxelTycoon_Data/Managed` directory inside the game folder (3): 
-![](assets/dll-mod-tutorial-5.png)
+After you launch Visual Studio, you'll see the welcome window. Hit *Create new project* there:
 
-Project for our mod is ready! Now it's time to make it do something.
+[[assets/dll-mod-tutorial-1.png]]
+
+Then choose *Class Library (.NET Standard)*:
+
+[[assets/dll-mod-tutorial-2.png]]
+
+Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
+
+[[assets/dll-mod-tutorial-3.png]]
+
+Now, we need to add references to libraries that contain APIs we want to access. To do this, right-click on the project dependencies item in the *Solution Explorer* (1), then click on *Add Reference...* (2):
+
+[[assets/dll-mod-tutorial-4.png]]
+
+*Reference Manager* window will appear. Hit *Browse* on the left (1) then *Browse* at the bottom (2) and select `Assembly-CSharp.dll` and `UnityEngine.CoreModule.dll` libraries that can be found in `VoxelTycoon_Data/Managed` directory inside the game folder (3):
+
+[[assets/dll-mod-tutorial-5.png]]
+
+The project for our mod is ready! Now it's time to make it do something.
 
 # Write some code
 
