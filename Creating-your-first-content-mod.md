@@ -180,7 +180,7 @@ The different colors of the palette are saved in the `.obj.meta` file and contai
 {
   "Materials": [,
 
-    // ...skipping a few colors here to to simplify an example...
+    // ...skipping a few colors here to to simplify the example...
 	
     {
       "Color": "ffde9f",
