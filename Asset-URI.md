@@ -1,3 +1,13 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Structure](#structure)
+- [File hierarchy](#file-hierarchy)
+- [URIs are always lowercased](#uris-are-always-lowercased)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 **Asset URI** is a unique identifier of the asset. It, in particular, used to reference one asset from another.
 
 URIs are automatically inferred from mod pack directory and asset file names.

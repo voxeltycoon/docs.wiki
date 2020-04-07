@@ -1,3 +1,20 @@
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
+- [Introduction](#introduction)
+- [Modeling suggestions](#modeling-suggestions)
+- [Basic concepts when modeling a building](#basic-concepts-when-modeling-a-building)
+- [Texturing the building](#texturing-the-building)
+- [Building export](#building-export)
+- [Building settings (`.house` file):](#building-settings-house-file)
+- [Building settings (`.citybuildingspawninfo` file)](#building-settings-citybuildingspawninfo-file)
+- [Asset Editor](#asset-editor)
+- [Localization (.strings)](#localization-strings)
+- [Publishing the mod](#publishing-the-mod)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
 _This community tutorial is generously provided by **scailman**_.
 
 # Introduction
