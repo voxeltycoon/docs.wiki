@@ -7,7 +7,7 @@
 
 ## Assets
 
-- [.patch](.patch-asset.md)
-- [.dll](.dll-asset.md)
+- [.patch](.patch-asset)
+- [.dll](.dll-asset)
 
 Other documentation currently in the works.
