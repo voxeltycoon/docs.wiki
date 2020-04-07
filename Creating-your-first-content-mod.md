@@ -41,7 +41,7 @@ VT texturing is very basic, it uses a 64x64 pixel square texture divided into di
 
 ![image8](https://user-images.githubusercontent.com/1748681/78715113-96dc6b00-7925-11ea-9e0e-d6c251e766e4.png)
 
-This base texture can be found in the folder "...Content \ your_first_pack /" where the game is installed.
+This base texture can be found in the folder `/Content/your_first_pack" where the game is installed.
 Once this texture has been applied to the model, we can start creating the unwrap separating all the polygons of the model depending on the color that we want them to have once it is finished.
 
 ![image1](https://user-images.githubusercontent.com/1748681/78715103-9512a780-7925-11ea-9f8d-aab31d2788f8.png)
