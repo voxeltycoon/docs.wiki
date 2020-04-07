@@ -1,4 +1,4 @@
-Author: **scailman**
+_This community tutorial is generously provided by **scailman**_.
 
 # Introduction
 
