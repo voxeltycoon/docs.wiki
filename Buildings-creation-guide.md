@@ -2,7 +2,7 @@ _Author: **scailman**_
 
 # Introduction
 
-This guide tries to show the basic steps to create a mod that adds new buildings in the city generation in Voxel Tycoon (as per v0.8).
+This guide tries to show the basic steps to create a mod that adds new buildings in the city generation in Voxel Tycoon (as per `v0.80`).
 
 The guide is not intended to teach you to modeling, so you must have a basic understanding of 3DS Max, Blender, Wings 3D, or any other program you want to use that allows you to import and export .obj files.
 
@@ -14,7 +14,7 @@ As in all games, there are certain recommendations that must be followed when cr
 * The size of the building should not exceed 5x5x10m.
 * The model must have the minimum details that make it recognizable but without overloading the model.
 * The colors have to be pastel colors so that match the same style as the rest of the buildings in the game.
-* Use dark tones for windows. I recommend the value #272727 (RGB 39,39,39).
+* Use dark tones for windows. I recommend the value `#272727 (rgb 39,39,39)`.
 
 # Basic concepts when modeling a building
 
@@ -28,7 +28,7 @@ A good practice is to start with a grid with the size of the building we want to
 Each grid represents 1x1 meter that matches a voxel in the game.
 Taking these dimensions into account, we know that the building must not exceed these limits when creating it.
 The building can have as many parts as it can be, but when we export it to the game, it is recommended that there be only one single object that conforms the entire building.
-The coordinate axis must be located at 0,0,0, although then the building is not centered with respect to the plane that we have used as a reference to define the size. This must be taken into account so that the building does not overlap with the roads or other buildings.
+The coordinate axis must be located at `0,0,0`, although then the building is not centered with respect to the plane that we have used as a reference to define the size. This must be taken into account so that the building does not overlap with the roads or other buildings.
 
 ![image11](https://user-images.githubusercontent.com/1748681/78715096-93e17a80-7925-11ea-8f3c-2b162014095c.png)
 
@@ -53,48 +53,47 @@ Later we will explain how to create the necessary settings so that the windows a
 # Building export
 
 Once we have the finished model, we can always export it to the game in .obj format. For now it is only a simple 3d model but later we will configure the necessary files so that the game recognizes it and can generate our building in the cities.
-All mods must be contained in the folder "...Content / <mod_name>".
-For convenience and order, it's recommended to follow the same directory structure that the game uses and that can be verified by opening the folder "...Content / base".
+All mods must be contained in the folder `/Content/<mod_name>`.
+For convenience and order, it's recommended to follow the same directory structure that the game uses and that can be verified by opening the folder `/Content/base`.
 
-# Building settings (.house file):
+# Building settings (`.house` file):
 
 In order for the game to recognize that we have created a building, we must create or copy the .house file of any existing building and modify the necessary parameters.
-This file is located in the folder "...Content / base / houses".
+This file is located in the folder `/Content/base/houses`.
 
 To edit the game files we only need a text editor such as Notepad ++, or Visual Studio Code. I highly recommend VS Code as you can compare side by side.
 
 ![image9](https://user-images.githubusercontent.com/1748681/78715094-92b04d80-7925-11ea-8ba9-a736c058f1b4.png)
 
-This is what the .house file looks like and contains the following parameters:
+This is what the `.house` file looks like and contains the following parameters:
 
--PopulationRange: Indicates the maximum and minimum population that the building will have when the city generates it.
+* `PopulationRange`: Indicates the maximum and minimum population that the building will have when the city generates it.
+* `CanHaveDemand` (true / false): This parameter indicates if it can request a product, as is the case in stores. In the rest of buildings the value is false.
 
--CanHaveDemand (true / false): This parameter indicates if it can request a product, as is the case in stores. In the rest of buildings the value is false.
+* `Size`: Specifies the size of the building. These are the values we use in the reference plane. For the value of Y, the height, we must always round up, for example, if our building measures 2.4m (2.4 voxels) we must always indicate a value of 3.
 
--Size: Specifies the size of the building. These are the values we use in the reference plane. For the value of Y, the height, we must always round up, for example, if our building measures 2.4m (2.4 voxels) we must always indicate a value of 3.
+* `Liveries`: In this parameter the path of the mesh of our building that we exported previously is indicated. Note that the first part of MeshUri (arab_buildinhgs), is the name of our mod followed by the name of the .obj file.
 
--Liveries: In this parameter the path of the mesh of our building that we exported previously is indicated. Note that the first part of MeshUri (arab_buildinhgs), is the name of our mod followed by the name of the .obj file.
+	* `default_night_1(..3)`: is the name of the different liveries to show the windows lit at night. 	There are three liveries that match the unwrap of the model.
 
-	-default_night_1 - 3: is the name of the different liveries to show the windows lit at night. 	There are three liveries that match the unwrap of the model.
+	* `MeshVariant`: Indicates the name of the variant specified in the .obj.meta file that defines 	the colors of the model that we will explain later.
 
-	- MeshVariant: Indicates the name of the variant specified in the .obj.meta file that defines 	the colors of the model that we will explain later.
+* `Price`: It is the price of the building, in this case the demolition price.
 
-- Price: It is the price of the building, in this case the demolition price.
+* `RunningCosts`: It is the operating cost of the building. As it is a city building, it has no effect on the player's finances. A null value indicates that loc automatically calculates the game.
 
--RunningCosts: It is the operating cost of the building. As it is a city building, it has no effect on the player's finances. A null value indicates that loc automatically calculates the game.
+* `Hidden` (true / false); This parameter indicates whether the object will appear in the game or in menus as buildable asset in the player's menu. Hide assets are still visible in game, Eg Locomotives in recipes.
 
--Hidden (true / false); This parameter indicates whether the object will appear in the game or in menus as buildable asset in the player's menu. Hide assets are still visible in game, Eg Locomotives in recipes.
-
-# Building settings (.citybuildingspawninfo file)
+# Building settings (`.citybuildingspawninfo` file)
 
 This file tells the game how our building should generate when a city grows.
 
 ![image12](https://user-images.githubusercontent.com/1748681/78715097-93e17a80-7925-11ea-85ac-55fcc75e75ab.png)
 
-- Uri; It is the path of the .house file that we explained previously.
--ProportionalCount: It is the proportion in which the building will appear with respect to the total number of buildings in the city.
--Density; Density of buildings in the city of this type.
--Biomes: This parameter indicates in which specific biome the building should appear. If the value is "null", the building will appear in all biomes, but if a biome is specified, the building will only appear in that biome as the buildings in the Arctic biome.
+* `Uri`: It is the path of the .house file that we explained previously.
+* `ProportionalCount`: It is the proportion in which the building will appear with respect to the total number of buildings in the city.
+* `Density`: Density of buildings in the city of this type.
+* `Biomes`: This parameter indicates in which specific biome the building should appear. If the value is "null", the building will appear in all biomes, but if a biome is specified, the building will only appear in that biome as the buildings in the Arctic biome.
 
 # Asset Editor
 
@@ -119,7 +118,7 @@ The different colors of the palette are saved in the .obj.meta file and contains
 
 The image shows the color palette of the example building. Not all colors are shown because the image would be too large but you can see the section of the variants.
 In the variant section the names of the three variants are defined for the night windows that appeared in the .house file named night_1 - 3.
-In this case the values 8, 9, 10 correspond to the colors in the upper section which are the ones to be replaced by the colors and parameters of the Variants section. To know what values you have to specify, the colors range from 0 to 15 (16 in total) but the easy way to find the correct colors is by the hexadecimal value. If color # 272727 was used, all colors with this value represent windows. Another parameter that can identify the windows in the Glossiness parameter, which in the rest of the colors will be 0.0.
+In this case the values 8, 9, 10 correspond to the colors in the upper section which are the ones to be replaced by the colors and parameters of the Variants section. To know what values you have to specify, the colors range from 0 to 15 (16 in total) but the easy way to find the correct colors is by the hexadecimal value. If color `#272727` was used, all colors with this value represent windows. Another parameter that can identify the windows in the Glossiness parameter, which in the rest of the colors will be 0.0.
 
 
 # Localization (.strings):
@@ -128,13 +127,13 @@ The location file allows indicating the name that will be shown in the menus or 
 
 ![image13](https://user-images.githubusercontent.com/1748681/78715100-9512a780-7925-11ea-9ea1-2170b9e4cccf.png)
 
-The image shows that the indicated LocalUri  language is English and in the Items section the path of all the files of the different objects created is specified, in this case several buildings (.house), a biome (, biome) and a plant (, plant).
-You can have as many .string files as languages you want to have in the mod.
+The image shows that the indicated `LocaleUri` language is English and in the Items section the path of all the files of the different objects created is specified, in this case several buildings (`.house`), a biome (`. biome`) and a plant (`.plant`).
+You can have as many `.strings` files as languages you want to have in the mod.
 
 # Publishing the mod:
 
-Once you have finished modeling the building, configuring the different files and applying the color palette, all you have to do is create an image of the mod (preview.png) that will be shown in the mod finder and that must have dimensions of 184x110 pixels.
-It is also necessary to create a pack.json file where the description of the mod is specified and which in turn allows the mod to appear in the mod selection window when creating a new game.
+Once you have finished modeling the building, configuring the different files and applying the color palette, all you have to do is create an image of the mod (preview.png) that will be shown in the mod finder and that must have dimensions of **184x110 pixels**.
+It is also necessary to create a `pack.json` file where the description of the mod is specified and which in turn allows the mod to appear in the mod selection window when creating a new game.
 
 ![image10](https://user-images.githubusercontent.com/1748681/78715095-9348e400-7925-11ea-8617-efb5a8d5b6b7.png)
 
