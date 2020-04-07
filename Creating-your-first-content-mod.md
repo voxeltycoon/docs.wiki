@@ -80,7 +80,42 @@ This file is located in the folder `/Content/base/houses`.
 
 To edit the game files we only need a text editor such as Notepad ++, or Visual Studio Code. I highly recommend VS Code as you can compare side by side.
 
-![image9](https://user-images.githubusercontent.com/1748681/78715094-92b04d80-7925-11ea-8ba9-a736c058f1b4.png)
+```json
+{
+  "PopulationRange": [8, 12],
+  "CanHaveDemand": false,
+  "Size": {
+    "X": 6,
+    "Y": 4,
+    "Z": 4
+  },
+  "Liveries": {
+    "default": {
+      "MeshUri": "arab_buildings/arab_house5_desert.obj",
+      "MeshVariant": null,
+      "Lights": null
+    },
+    "default_night_1": {
+      "MeshUri": "arab_buildings/arab_house5_desert.obj",
+      "MeshVariant": "night_1",
+      "Lights": null
+    },
+    "default_night_2": {
+      "MeshUri": "arab_buildings/arab_house5_desert.obj",
+      "MeshVariant": "night_2",
+      "Lights": null
+    },
+	"default_night_3": {
+      "MeshUri": "arab_buildings/arab_house5_desert.obj",
+      "MeshVariant": "night_3",
+      "Lights": null
+    }
+  },
+  "Price": 8800.0,
+  "RunningCosts": null,
+  "Hidden": false
+}
+```
 
 This is what the `.house` asset file looks like and contains the following parameters:
 
@@ -105,7 +140,16 @@ This is what the `.house` asset file looks like and contains the following param
 
 This file tells the game how our building should generate when a city grows.
 
-![image12](https://user-images.githubusercontent.com/1748681/78715097-93e17a80-7925-11ea-85ac-55fcc75e75ab.png)
+```json
+{
+  "Uri": "arab_buildings/arab_house5.house",
+  "ProportionalCount": 50,
+  "Density": 0.0,
+  "Biomes": [
+    "arab_buildings/desert2.biome"
+  ]
+}
+```
 
 * `Uri`: It is the path of the .house file that we explained previously.
 * `ProportionalCount`: It is the proportion in which the building will appear with respect to the total number of buildings in the city.
@@ -132,7 +176,70 @@ _Once we have finished applying the colors, the building will look like this._
 
 The different colors of the palette are saved in the `.obj.meta` file and contain the different variants that indicate what color and properties should be replaced for the effect of illuminated windows.
 
-![image3](https://user-images.githubusercontent.com/1748681/78715106-95ab3e00-7925-11ea-8946-9e1816f1ef29.png)
+```json
+{
+  "Materials": [
+    // ...
+    {
+      "Color": "ffde9f",
+      "Glassiness": 0.0,
+      "Specular": 0.0,
+      "Smoothness": 0.0,
+      "Emission": 0.0
+    },
+    {
+      "Color": "a78466",
+      "Glassiness": 0.0,
+      "Specular": 0.0,
+      "Smoothness": 0.0,
+      "Emission": 0.0
+    },
+    {
+      "Color": "c0c199",
+      "Glassiness": 0.0,
+      "Specular": 0.0,
+      "Smoothness": 0.0,
+      "Emission": 0.0
+    },
+    {
+      "Color": "6a5341",
+      "Glassiness": 0.0,
+      "Specular": 0.0,
+      "Smoothness": 0.0,
+      "Emission": 0.0
+    }
+  ],
+  "Variants": {
+    "night_1": {
+      "8": {
+        "Color": "aa9d68",
+        "Glassiness": 0.0,
+        "Specular": 0.0,
+        "Smoothness": 0.0,
+        "Emission": 1.0
+      }
+    },
+    "night_2": {
+      "9": {
+        "Color": "aa9d68",
+        "Glassiness": 0.0,
+        "Specular": 0.0,
+        "Smoothness": 0.0,
+        "Emission": 1.0
+      }
+    },
+    "night_3": {
+      "10": {
+        "Color": "aa9d68",
+        "Glassiness": 0.0,
+        "Specular": 0.0,
+        "Smoothness": 0.0,
+        "Emission": 1.0
+      }
+    }
+  }
+}
+```
 
 The image shows the color palette of the example building. Not all colors are shown because the image would be too large but you can see the section of the variants.
 In the variant section, the names of the three variants are defined for the night windows that appeared in the `.house` file named `night_1 - 3`.
@@ -143,15 +250,55 @@ In this case, the values 8, 9, 10 correspond to the colors in the upper section 
 
 The location file allows indicating the name that will be shown in the menus or in the new information tool (pre-alpha 0.80) of the building.
 
-![image13](https://user-images.githubusercontent.com/1748681/78715100-9512a780-7925-11ea-9ea1-2170b9e4cccf.png)
+```json
+{
+  "LocaleUri": "base/en.locale",
+  "Items": {
+    //Biomes
+	"arab_buildings/desert2.biome#DisplayName": "Desert",
+	//Vegetation
+	"arab_buildings/palm_tree.plant#DisplayName": "Palm tree",
+	//Buildings
+	"arab_buildings/arab_house1.house#DisplayName": "House 1",
+	"arab_buildings/arab_house2.house#DisplayName": "House 2",
+	"arab_buildings/arab_house3.house#DisplayName": "House 3",
+	"arab_buildings/arab_house4.house#DisplayName": "House 4",
+	"arab_buildings/arab_house5.house#DisplayName": "House 5",
+	"arab_buildings/arab_obelisc_desert.house#DisplayName": "Obelisk",
+	"arab_buildings/arab_store.house#DisplayName": "Store",
+	"arab_buildings/arab_watertower.house#DisplayName": "Water tower",
+	}
+}
+```
 
 The image shows that the indicated `LocaleUri` language is English and in the Items section the path of all the files of the different objects created is specified, in this case several buildings (`.house`), a biome (`. biome`) and a plant (`.plant`).
 You can have as many `.strings` files as languages you want to have in the mod.
 
 # Publishing the mod
 
-Once you have finished modeling the building, configuring the different files and applying the color palette, all you have to do is create an image of the mod (preview.png) that will be shown in the mod finder and that must have dimensions of **184x110 pixels**.
+Once you have finished modeling the building, configuring the different files and applying the color palette, all you have to do is create an image of the mod (`preview.png`) that will be shown in the mod finder and that must have dimensions of **184x110 pixels**.
 It is also necessary to create a `pack.json` file where the description of the mod is specified and which in turn allows the mod to appear in the mod selection window when creating a new game.
 
-![image10](https://user-images.githubusercontent.com/1748681/78715095-9348e400-7925-11ea-8617-efb5a8d5b6b7.png)
+```json
+{
+    "Title" : "Adobe buildings V1.0",
+    "Description" : "This mod add new desert biome and 8 specific buildings for this biome.
+	
+	Buildings:
+	- 5 different residential  houses
+	- 1 shop for all base game items
+	- 1 obelisk
+	- 1 Water tower
+	
+	Biomes:
+	- Desert with palm trees
+	
+	Localization: bg, de, en, es, fr, it, nl, pl, pt, ru, tr, uk.
+	
+	Changelog:
+	-Release.
+	
+	Version: 1.0."
+ }
+```
 
