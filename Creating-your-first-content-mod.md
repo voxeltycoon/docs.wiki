@@ -1,4 +1,4 @@
-_Author: **scailman**_
+Author: **scailman**
 
 # Introduction
 
