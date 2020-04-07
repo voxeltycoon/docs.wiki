@@ -73,7 +73,7 @@ Once we have the finished model, we can always export it to the game in .obj for
 All mods must be contained in the folder `/Content/<mod_name>`.
 For convenience and order, it's recommended to follow the same directory structure that the game uses and that can be verified by opening the folder `/Content/base`.
 
-# Building settings (`.house` file):
+# Building settings (`.house` asset):
 
 In order for the game to recognize that we have created a building, we must create or copy the .house file of any existing building and modify the necessary parameters.
 This file is located in the folder `/Content/base/houses`.
@@ -101,7 +101,7 @@ This is what the `.house` asset file looks like and contains the following param
 
 * `Hidden` (true / false); This parameter indicates whether the object will appear in the game or in menus as a buildable asset in the player's menu. Hide assets are still visible in-game, eg. locomotives in recipes.
 
-# Building settings (`.citybuildingspawninfo` file)
+# Building settings (`.citybuildingspawninfo` asset)
 
 This file tells the game how our building should generate when a city grows.
 
@@ -139,7 +139,7 @@ In the variant section, the names of the three variants are defined for the nigh
 In this case, the values 8, 9, 10 correspond to the colors in the upper section which are the ones to be replaced by the colors and parameters of the Variants section. To know what values you have to specify, the colors range from 0 to 15 (16 in total) but the easy way to find the correct colors is by the hexadecimal value. If color `#272727` was used, all colors with this value represent windows. Another parameter that can identify the windows in the Glossiness parameter, which in the rest of the colors will be 0.0.
 
 
-# Localization (.strings)
+# Localization (`.strings` asset)
 
 The location file allows indicating the name that will be shown in the menus or in the new information tool (pre-alpha 0.80) of the building.
 

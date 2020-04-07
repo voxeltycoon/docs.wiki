@@ -2,6 +2,7 @@
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
 
+- [Introduction](#introduction)
 - [Set up the environment](#set-up-the-environment)
 - [Create a new project](#create-a-new-project)
 - [Write some code](#write-some-code)
@@ -13,6 +14,8 @@
 - [Enjoy yourself](#enjoy-yourself)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
+
+# Introduction
 
 This tutorial will guide you through the process of creating your first `.dll` mod for Voxel Tycoon.
 
