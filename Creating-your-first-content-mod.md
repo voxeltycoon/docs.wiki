@@ -105,7 +105,7 @@ To edit the game files we only need a text editor such as Notepad ++, or Visual 
       "MeshVariant": "night_2",
       "Lights": null
     },
-	"default_night_3": {
+    "default_night_3": {
       "MeshUri": "arab_buildings/arab_house5_desert.obj",
       "MeshVariant": "night_3",
       "Lights": null
@@ -179,7 +179,7 @@ The different colors of the palette are saved in the `.obj.meta` file and contai
 ```json
 {
   "Materials": [
-    // ...
+    // We cut out other colors to simply an example
     {
       "Color": "ffde9f",
       "Glassiness": 0.0,
@@ -254,11 +254,8 @@ The location file allows indicating the name that will be shown in the menus or 
 {
   "LocaleUri": "base/en.locale",
   "Items": {
-    //Biomes
 	"arab_buildings/desert2.biome#DisplayName": "Desert",
-	//Vegetation
 	"arab_buildings/palm_tree.plant#DisplayName": "Palm tree",
-	//Buildings
 	"arab_buildings/arab_house1.house#DisplayName": "House 1",
 	"arab_buildings/arab_house2.house#DisplayName": "House 2",
 	"arab_buildings/arab_house3.house#DisplayName": "House 3",
