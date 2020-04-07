@@ -1,16 +1,16 @@
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**  *generated with [DocToc](https://github.com/thlorenz/doctoc)*
+
 
 - [Introduction](#introduction)
 - [Modeling suggestions](#modeling-suggestions)
 - [Basic concepts when modeling a building](#basic-concepts-when-modeling-a-building)
 - [Texturing the building](#texturing-the-building)
 - [Building export](#building-export)
-- [Building settings (`.house` file):](#building-settings-house-file)
-- [Building settings (`.citybuildingspawninfo` file)](#building-settings-citybuildingspawninfo-file)
+- [Building settings (`.house` asset)](#building-settings-house-asset)
+- [Building settings (`.citybuildingspawninfo` asset)](#building-settings-citybuildingspawninfo-asset)
 - [Asset Editor](#asset-editor)
-- [Localization (.strings)](#localization-strings)
+- [Localization (`.strings` asset)](#localization-strings-asset)
 - [Publishing the mod](#publishing-the-mod)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
@@ -73,7 +73,7 @@ Once we have the finished model, we can always export it to the game in .obj for
 All mods must be contained in the folder `/Content/<mod_name>`.
 For convenience and order, it's recommended to follow the same directory structure that the game uses and that can be verified by opening the folder `/Content/base`.
 
-# Building settings (`.house` asset):
+# Building settings (`.house` asset)
 
 In order for the game to recognize that we have created a building, we must create or copy the .house file of any existing building and modify the necessary parameters.
 This file is located in the folder `/Content/base/houses`.
