@@ -2,7 +2,7 @@
 
 ## Tutorials
 
-- [Creating your first content mod](Creating-your-first-content-mod)
+- [Creating your first content mod](Creating-your-first-content-mod) (by *scailman*)
 - [Creating your first .dll mod](Creating-your-first-.dll-mod)
 
 ## Assets
