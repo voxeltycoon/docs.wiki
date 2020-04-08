@@ -1,5 +1,7 @@
 # Welcome to the Voxel Tycoon modding documentation!
 
+> This documentation is - obviously - work in progress.
+
 ## Guides
 
 - [Creating your first content mod](Creating-your-first-content-mod) (by *scailman*)
@@ -14,5 +16,3 @@
 
 - [.patch](.patch-asset)
 - [.dll](.dll-asset)
-
-Other documentation currently in the works.
