@@ -44,7 +44,7 @@ Create a new `.txt` file, rename it to `pack.json`, and place it in your mod's r
  }
 ```
 
-# Publish, update and unpublish
+# Publish, update, and unpublish
 
 Just click on your mod in the **Installed** tab, and choose the appropriate action.
 
