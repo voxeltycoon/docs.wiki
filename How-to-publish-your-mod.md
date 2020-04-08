@@ -10,7 +10,7 @@ This step-by-step guide is intended for mod creators who want to feature their c
 - [Prepare mod for publishing](#prepare-mod-for-publishing)
   - [Add preview image](#add-preview-image)
   - [Set custom title and description](#set-custom-title-and-description)
-- [Publish, update and unpublish](#publish-update-and-unpublish)
+- [Publish, update, and unpublish](#publish-update-and-unpublish)
 - [Limits](#limits)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
