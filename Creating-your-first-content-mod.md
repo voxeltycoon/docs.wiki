@@ -298,3 +298,4 @@ It is also necessary to create a `pack.json` file where the description of the m
  }
 ```
 
+Please see [How to publish your mod](How-to-publish-your-mod) for details.
