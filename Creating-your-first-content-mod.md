@@ -1,8 +1,13 @@
+_This community guide is generously provided by **scailman**_.
+
+This guide tries to show the basic steps to create a mod that adds new buildings in the city generation in Voxel Tycoon (as per `v0.80`).
+
+The guide is not intended to teach you modeling, so you must have a basic understanding of 3DS Max, Blender, Wings 3D, or any other program you want to use that allows you to import and export .obj files.
+
 <!-- START doctoc generated TOC please keep comment here to allow auto update -->
 <!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
 **Table of Contents**
 
-- [Introduction](#introduction)
 - [Modeling suggestions](#modeling-suggestions)
 - [Basic concepts when modeling a building](#basic-concepts-when-modeling-a-building)
 - [Texturing the building](#texturing-the-building)
@@ -14,14 +19,6 @@
 - [Publishing the mod](#publishing-the-mod)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-_This community tutorial is generously provided by **scailman**_.
-
-# Introduction
-
-This guide tries to show the basic steps to create a mod that adds new buildings in the city generation in Voxel Tycoon (as per `v0.80`).
-
-The guide is not intended to teach you modeling, so you must have a basic understanding of 3DS Max, Blender, Wings 3D, or any other program you want to use that allows you to import and export .obj files.
 
 # Modeling suggestions
 

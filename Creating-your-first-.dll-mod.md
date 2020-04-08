@@ -1,22 +1,3 @@
-<!-- START doctoc generated TOC please keep comment here to allow auto update -->
-<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
-**Table of Contents**
-
-- [Introduction](#introduction)
-- [Set up the environment](#set-up-the-environment)
-- [Create a new project](#create-a-new-project)
-- [Write some code](#write-some-code)
-  - [Implement the `IMod` interface](#implement-the-imod-interface)
-  - [Access Notification Manager API](#access-notification-manager-api)
-- [Run the mod](#run-the-mod)
-  - [Compile the mod into a DLL](#compile-the-mod-into-a-dll)
-  - [Run the game](#run-the-game)
-- [Enjoy yourself](#enjoy-yourself)
-
-<!-- END doctoc generated TOC please keep comment here to allow auto update -->
-
-# Introduction
-
 This tutorial will guide you through the process of creating your first `.dll` mod for Voxel Tycoon.
 
 To get a common understanding of how `.dll` mods work and what is possible to be done with then, please refer [.dll asset documentation page](.dll-asset).
@@ -28,6 +9,23 @@ After finishing this tutorial, you will know how to:
 * Setup development environment
 * Build super simple but working `.dll` mod that
  shows custom in-game notifications
+
+
+<!-- START doctoc generated TOC please keep comment here to allow auto update -->
+<!-- DON'T EDIT THIS SECTION, INSTEAD RE-RUN doctoc TO UPDATE -->
+**Table of Contents**
+
+- [Set up the environment](#set-up-the-environment)
+- [Create a new project](#create-a-new-project)
+- [Write some code](#write-some-code)
+  - [Implement the `IMod` interface](#implement-the-imod-interface)
+  - [Access Notification Manager API](#access-notification-manager-api)
+- [Run the mod](#run-the-mod)
+  - [Compile the mod into a DLL](#compile-the-mod-into-a-dll)
+  - [Run the game](#run-the-game)
+- [Enjoy yourself](#enjoy-yourself)
+
+<!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
 # Set up the environment
 

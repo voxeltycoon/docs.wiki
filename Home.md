@@ -1,10 +1,14 @@
 # Welcome to the Voxel Tycoon modding documentation!
 
-## Tutorials
+## Guides
 
 - [Creating your first content mod](Creating-your-first-content-mod) (by *scailman*)
 - [Creating your first .dll mod](Creating-your-first-.dll-mod)
 - [How to publish your mod](How-to-publish-your-mod)
+
+## Topics
+
+- [Asset URI](Asset-URI)
 
 ## Assets
 
