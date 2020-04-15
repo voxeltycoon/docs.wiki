@@ -35,7 +35,7 @@ In this tutorial, we will use **Visual Studio (Community 2019)** for this purpos
 
 Ensure that you have *.NET Desktop development* workload installed:
 
-[[assets/dll-mod-tutorial-2-1.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-2-1.png]]
 
 Besides Visual Studio, you'll need - obviously - a licensed copy of [Voxel Tycoon](//voxeltycoon.xyz/buy) to test and [publish your mods](https://voxeltycoon.xyz/publish_your_mod).
 
@@ -45,23 +45,23 @@ Actually, this concludes all the preparations you need to start developing your 
 
 After you launch Visual Studio, you'll see the welcome window. Hit *Create new project* there:
 
-[[assets/dll-mod-tutorial-1.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-1.png]]
 
 Then choose *Class Library (.NET Standard)* (make sure you choose C# one, not Visual Basic):
 
-[[assets/dll-mod-tutorial-2.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-2.png]]
 
 Name your project and choose where it should be placed (this where your source code will be located, not the result DLL file,  so **DO NOT** choose game's *Content* folder):
 
-[[assets/dll-mod-tutorial-3.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-3.png]]
 
 Now, we need to add references to libraries that contain APIs we want to access. To do this, right-click on the project dependencies item in the *Solution Explorer* (1), then click on *Add Reference...* (2):
 
-[[assets/dll-mod-tutorial-4.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-4.png]]
 
 *Reference Manager* window will appear. Hit *Browse* on the left (1) then *Browse* at the bottom (2) and select `Assembly-CSharp.dll` and `UnityEngine.CoreModule.dll` libraries that can be found in `VoxelTycoon_Data/Managed` directory inside the game folder (3):
 
-[[assets/dll-mod-tutorial-5.png]]
+[[assets/dll-mod-tutorial/dll-mod-tutorial-5.png]]
 
 The project for our mod is ready! Now it's time to make it do something.
 
