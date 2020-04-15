@@ -2,7 +2,7 @@ _This community guide is generously provided by **scailman**_.
 
 Steam locomotives and some diesel locomotives use rods to be able to move the wheels. In VT it's necessary to specify the position and rotation of each of rod so the game can animate them.
 
-This section within the .trainunit asset defines the different loops of the locomotive rods and the positions and rotations in the eight frames that each animation has.
+This section within the `.trainunit` asset defines the different loops of the locomotive rods and the positions and rotations in the eight frames that each animation has.
 
 It's important to mention the starting position and mesh origin for each piece:
 
@@ -106,13 +106,13 @@ Each animation is made up of eight frames ranging from 0 to 1. Each frame rotate
 
 We will start animating the coupling rod. The first thing is to turn the central wheel clockwise 45 degrees by rotating on the X-axis, and then move the coupling rod to coincide with the point of attachment of the wheel.
 
-Once we have the rod in position, we must write down the positions on the Y-axis and Z-axis, which are the values that we have to enter in the second frame of the animation of the coupling rod in the .trainunit asset.
+Once we have the rod in position, we must write down the positions on the Y-axis and Z-axis, which are the values that we have to enter in the second frame of the animation of the coupling rod in the `.trainunit` asset.
 
 ![](assets/train-tutorial/image2.png)
 
 The axes can change according to the 3d modeling program we are using, but the positions will always be the same.
 
-Also, see that position Z has the a negative symbol in the .trainunit asset.
+Also, see that position Z has the a negative symbol in the `.trainunit` asset.
 
 We will keep moving the coupling rod in the same way until we reach the fifth frame that represents half of the animation, where we just need to change the sign of the remaining frames on the Z-axis and repeat the values of the Y-axis frames.
 

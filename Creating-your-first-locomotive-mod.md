@@ -181,7 +181,7 @@ Some sections are null, that means it hasn't been specified, or that this parame
 * `Coupling2Uri`: Path of the rear locomotive `.traincoupling` asset.
 > **Note:** Only cars with the same couplings could be coupled.
 * `Hidden`: This parameter makes the locomotive not appear in the vehicle purchase menu. By default the value is `false`, but if the steam locomotive is articulated or requieres separate units (eg. Steam locomotive engine & tender, or fixed car suburban/subway set), this value will be `true`.
-* `Submeshes (Array)`: This section specifies the different meshes and animation parameters of the meshes of the rods of steam locomotives.
+* `Submeshes (Array)`: This section specifies the different meshes and animation parameters of the meshes of the rods of steam locomotives (see [Animating locomotive rods](Animating-locomotive-rods) guide).
 * `AnimationReferenceWheelRadius`: Specifies the radius that the connecting rods will follow in the locomotives that have connecting rods.
 * `ResearchUri`: If the locomotive needs to be researched in order to use it, this parameter indicates the path of the .research asset.
 * `Explosive`: This parameter causes the locomotive or vehicle to explode in the event of an accident causing damage to the surrounding area. By default the value is false.
