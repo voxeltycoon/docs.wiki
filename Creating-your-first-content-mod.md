@@ -17,6 +17,7 @@ The guide is not intended to teach you modeling, so you must have a basic unders
 - [Asset Editor](#asset-editor)
 - [Localization (`.strings` asset)](#localization-strings-asset)
 - [Publishing the mod](#publishing-the-mod)
+- [Further reading](#further-reading)
 
 <!-- END doctoc generated TOC please keep comment here to allow auto update -->
 
@@ -298,4 +299,7 @@ It is also necessary to create a `pack.json` file where the description of the m
  }
 ```
 
-Please see [How to publish your mod](How-to-publish-your-mod) for details.
+# Further reading
+
+* [How to publish your mod](How-to-publish-your-mod)
+- [Creating your first locomotive mod](Creating-your-first-locomotive-mod)

@@ -274,4 +274,5 @@ You can have as many `.strings` assets as languages you want in the same folder.
 
 # Further reading
 
+* [How to publish your mod](How-to-publish-your-mod)
 * [Animating locomotive rods](Animating-locomotive-rods)
