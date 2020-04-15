@@ -262,9 +262,9 @@ The .strings asset specifies the text that will be displayed in severals windows
   "LocaleUri": "base/en.locale",
   "Items": {
     "br_class05/steam_engine_6.trainunit#DisplayName": "Br Class 05 Engine",
-      "br_class05/steam_engine_6_tender.trainunit#DisplayName": "Br Class 05 Tender",
-      "br_class05/steam_engine_6.trainrecipe#DisplayName": "Br Class 05"
-    }
+    "br_class05/steam_engine_6_tender.trainunit#DisplayName": "Br Class 05 Tender",
+    "br_class05/steam_engine_6.trainrecipe#DisplayName": "Br Class 05"
+  }
 }
 ```
 
