@@ -268,7 +268,7 @@ The location file allows indicating the name that will be shown in the menus or 
 }
 ```
 
-The image shows that the indicated `LocaleUri` language is English and in the Items section the path of all the files of the different objects created is specified, in this case several buildings (`.house`), a biome (`. biome`) and a plant (`.plant`).
+The image shows that the indicated `LocaleUri` language is English and in the Items section the path of all the files of the different objects created is specified, in this case several buildings (`.house`), a biome (`.biome`) and a plant (`.plant`).
 You can have as many `.strings` files as languages you want to have in the mod.
 
 # Publishing the mod
