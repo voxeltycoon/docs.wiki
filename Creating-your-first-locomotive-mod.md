@@ -274,4 +274,4 @@ You can have as many `.strings` assets as languages you want in the same folder.
 
 # Further reading
 
-[Animating locomotive rods](Animating-locomotive-rods)
+* [Animating locomotive rods](Animating-locomotive-rods)
