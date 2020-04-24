@@ -1,1 +1,1 @@
-# Documentation has moved to **[docs.voxeltycoon.xyz](docs.voxeltycoon.xyz)**
+# Documentation has moved to **[docs.voxeltycoon.xyz](https://docs.voxeltycoon.xyz)**
